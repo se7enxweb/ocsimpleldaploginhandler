@@ -1,6 +1,6 @@
 {
-  "name": "opencontent/ocsimpleldaploginhandler-ls",
-  "description": "OpenContent simple ldap login handler",
+  "name": "se7enxweb/ocsimpleldaploginhandler",
+  "description": "A login handler that authenticates existing Exponential users with an LDAP bind.",
   "type": "exponential-extension",
   "authors": [
     {
